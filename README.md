@@ -109,3 +109,6 @@ est obligatoire sur l'API publique, et le style est appliqué à la compilation 
 `.editorconfig`.
 
 Avant une première contribution : [CONTRIBUTING.md](CONTRIBUTING.md).
+## Licence
+
+Distribué sous licence **MIT**. Voir le fichier [LICENSE](LICENSE).
